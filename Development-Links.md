@@ -1,0 +1,1 @@
+[Java 1.8 API documentation](https://docs.oracle.com/javase/8/docs/api/index.html?index-files/index-1.html)
