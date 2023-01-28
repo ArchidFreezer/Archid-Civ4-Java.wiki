@@ -6,7 +6,7 @@ Currently the code can do the following:
 * Automatically create the java classes necessary for the export/import for a new type from the schema files
 * Generate html help files from the schemas
 
-Currently the code procvesses the following Infos:
+Currently the code can process the following Infos:
 * BonusInfo
 * BonusTypeInfo
 * BuildingInfo
